@@ -1,0 +1,38 @@
+[
+  {
+    "nome": "Fundamentos de Redes de Computadores",
+    "progresso": 100,
+    "status": "concluida",
+    "nota": "100% finalizada"
+  },
+  {
+    "nome": "Introdução à Segurança da Informação",
+    "progresso": 67,
+    "status": "em_andamento",
+    "nota": "Continuar em 8. Prepare (faltam 3 exercícios, 1 prática e 2 avaliações)"
+  },
+  {
+    "nome": "Matemática e Lógica",
+    "progresso": 0,
+    "status": "pendente",
+    "nota": "0/9 conteúdos, 0/6 exercícios, 0/2 avaliações"
+  },
+  {
+    "nome": "Introdução à Programação de Computadores",
+    "progresso": 0,
+    "status": "pendente",
+    "nota": "0/7 conteúdos, 0/6 exercícios, 0/2 avaliações"
+  },
+  {
+    "nome": "Computação em Nuvem",
+    "progresso": 0,
+    "status": "pendente",
+    "nota": "0/8 conteúdos, 0/6 exercícios, 0/2 avaliações"
+  },
+  {
+    "nome": "Labvida em Engenharia de Software 1",
+    "progresso": 0,
+    "status": "pendente",
+    "nota": "Não iniciada (0%)"
+  }
+]
