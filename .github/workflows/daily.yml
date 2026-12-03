@@ -1,1 +1,28 @@
+name: Disparo Diario Bot Estudos
 
+on:
+  schedule:
+    # 11:00 UTC equivale a 08:00 no horario de Brasilia (UTC-3)
+    - cron: '0 11 * * *'
+  workflow_dispatch: # Permite rodar manualmente para testar
+
+jobs:
+  executar-bot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar codigo do repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Rodar o bot
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+        run: python bot.py
